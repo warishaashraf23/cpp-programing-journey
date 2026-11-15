@@ -27,27 +27,31 @@ while (1)
     cout<<"6:Search a Student\n";
     cout<<"7:Exist\n";
     cin>>ch;
-    if (ch=='1'){
+    switch (ch){
+        case'1':
     AddData();
-     if (ch=='2')
+    break;
+     case '2':
      DisplayData();
-else if (ch=='3')
+     break;
+case '3':
  ModifyData();
-else if (ch=='4')
+ break;
+case '4':
  DeleteData();
-else if (ch=='5')
+ break;
+case '5':
  HighestMarks();
-else if (ch=='6')
+ break;
+case '6':
  Search();
-else if (ch=='7')
- {
+ break;
+case '7':
 break;
-}
-}
-else{
+default:
 cout<<"You entered the wrong option";
-}
 return 0;
+}
 }
 }
 void AddData()
@@ -189,13 +193,3 @@ if (s.rollno==r)
 }
 ifs.close();
 }
-
-
-
-
-
-
-
-
-
-
