@@ -1,0 +1,37 @@
+# Student Management System – Output
+
+### Main Menu
+
+```text
+1:Add Student data
+2:Display Student data
+3:Modify Student data
+4:Delete Student data
+5:Display student data with highest marks
+6:Search a Student
+7:Exit
+```
+
+### Add Student Data
+
+```text
+The rollno of the student:
+101
+The name of the student:
+Ali
+The marks of the student:
+85
+```
+
+
+### Search Student
+
+```text
+The rollno you want to search:
+101
+
+Student name is:
+Ali
+Student marks is:
+85
+```
