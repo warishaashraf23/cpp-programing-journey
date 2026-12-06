@@ -1,0 +1,97 @@
+text
+Main Menu of products
+1.Add product
+2.Display product
+3.Modify product
+4.Delete product
+
+Main Menue of purchases
+5.Purchase product
+6.Display purchases
+
+Main Menu of sales
+7.Sell product
+8.Sale transaction
+9.Display sales
+10.Display revenue
+11.Exit
+
+1
+Add product id
+101
+Product name is
+Laptop
+Enter balance
+20
+New product added successfully
+
+2
+*****Product Data*****
+Product id is
+101
+Product name is
+Laptop
+Product balance is
+20
+
+5
+Purchase id is
+501
+Product id is
+101
+Quantity of product
+10
+Price per unit of product
+50000
+
+6
+*****Purchase Data*****
+Purchase id is
+501
+Product id is
+101
+Product quantity is
+10
+Product price per unit is
+50000
+
+7
+Enter product ID to sell:
+101
+Available balance
+30
+Required quantity
+5
+Sale id of product
+701
+Product id is
+101
+Quantity of product
+5
+Price per unit of product
+60000
+Product sold successfully
+
+8
+All transactions
+Product id is
+101
+Product sales id is
+701
+Product ppu is
+60000
+Product quantity is
+5
+
+9
+Sales Data
+Sale ID: 701
+Product ID: 101
+Quantity: 5
+Price per unit: 60000
+Revenue: 300000
+
+10
+Total Revenue = 300000
+
+11
